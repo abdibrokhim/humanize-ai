@@ -2,7 +2,7 @@
   "lockfileVersion": 1,
   "workspaces": {
     "": {
-      "name": "catalyst",
+      "name": "humanizeai",
       "dependencies": {
         "@aws-sdk/client-ses": "3.758.0",
         "@next/third-parties": "15.0.2",

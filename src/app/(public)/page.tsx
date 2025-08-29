@@ -3,7 +3,7 @@ import { logger } from "@/lib/logger";
 import Image from "next/image";
 
 export default function Home() {
-  logger.info("Hello, Catalyst!");
+  logger.info("Hello, Humanize AI!");
   const words = [
     "Next.js",
     "Tailwind",

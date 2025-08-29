@@ -13,7 +13,7 @@ jobs:
       # Public
 
       ## General
-      NEXT_PUBLIC_AUTHORITY: https://catalyst.richardkovacs.dev
+      NEXT_PUBLIC_AUTHORITY: https://humanize.yaps.gg
 
       ## Auth
       NEXT_PUBLIC_AUTH_REDIRECT_URL: /dashboard

@@ -41,7 +41,7 @@ export default function HelloWorld({ name }: MailProps) {
         </Head>
         <Body className="text-primary bg-primary py-6">
           <Container className="p-6 mx-auto bg-white rounded-lg">
-            <Heading className="text-center">Hello from Catalyst!</Heading>
+            <Heading className="text-center">Hello from Humanize AI!</Heading>
             <Text>
               Hi, <b>{name}!</b>
             </Text>
@@ -53,7 +53,7 @@ export default function HelloWorld({ name }: MailProps) {
             </ul>
             <Text>
               Either way, congratulations! You're now (almost?) ready to send emails with
-              Catalyst.
+              Humanize AI.
             </Text>
           </Container>
         </Body>

@@ -3,8 +3,8 @@ import { Metadata } from "next";
 
 const path = "/privacy-policy";
 // TODO: change to the actual company
-const title = "Privacy Policy | Catalyst";
-const description = "Privacy Policy for Catalyst";
+const title = "Privacy Policy | Humanize AI";
+const description = "Privacy Policy for Humanize AI";
 
 export const metadata: Metadata = {
   title,
@@ -63,8 +63,7 @@ export default function PrivacyPolicy() {
           <p>
             <strong>Company</strong> (referred to as either &quot;the Company&quot;,
             &quot;We&quot;, &quot;Us&quot; or &quot;Our&quot; in this Agreement) refers to
-            {/* TODO: change to the actual company */}
-            Catalyst.
+            Humanize AI.
           </p>
         </li>
         <li>
@@ -122,16 +121,16 @@ export default function PrivacyPolicy() {
         <li>
           <p>
             {/* TODO: change to the actual website */}
-            <strong>Website</strong> refers to Catalyst, accessible from{" "}
+            <strong>Website</strong> refers to Humanize AI, accessible from{" "}
             {/* TODO: change to the actual website */}
             <a
-              href="https://catalyst.richardkovacs.dev"
+              href="https://humanize.yaps.gg"
               rel="external nofollow noopener"
               target="_blank"
               className="text-primary underline"
             >
               {/* TODO: change to the actual website */}
-              https://catalyst.richardkovacs.dev
+              https://humanize.yaps.gg
             </a>
           </p>
         </li>

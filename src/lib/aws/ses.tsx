@@ -29,7 +29,7 @@ export async function sendEmail(from: string, to: string, name: string) {
     },
     Message: {
       Subject: {
-        Data: "Hello from Catalyst!",
+        Data: "Hello from Humanize AI!",
       },
       Body: {
         Html: {

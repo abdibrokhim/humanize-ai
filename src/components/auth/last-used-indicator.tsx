@@ -17,7 +17,7 @@ export default function LastUsedIndicator({
   const [isLastUsed, setIsLastUsed] = useState(false);
 
   useEffect(() => {
-    const lastUsed = localStorage.getItem("catalyst-auth-method") === provider;
+    const lastUsed = localStorage.getItem("humanizeai-auth-method") === provider;
     setIsLastUsed(lastUsed);
   }, [provider]);
 

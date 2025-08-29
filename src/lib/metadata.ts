@@ -1,15 +1,15 @@
 import { Metadata } from "next";
 
-export const metaTitle = "Catalyst - Next.js Starter Kit";
+export const metaTitle = "Humanize AI";
 export const metaDescription =
-  "Catalyst is a Next.js starter kit that helps you build modern web applications faster and easier than ever before.";
-export const canonicalUrl = "https://catalyst.richardkovacs.dev";
+  "Humanize AI text with #1 AI humanizer, for free. Easily convert AI-generated text into human-like content.";
+export const canonicalUrl = "https://humanize.yaps.gg";
 
 export const openGraph: Metadata["openGraph"] = {
   title: metaTitle,
   description: metaDescription,
   type: "website",
-  siteName: "Catalyst",
+  siteName: "Humanize AI",
   locale: "en_US",
   images: [
     {

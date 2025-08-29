@@ -25,8 +25,8 @@ export async function AppSidebar() {
     <Sidebar>
       <SidebarHeader className="pl-[22px] py-3.5">
         <Link href="/dashboard" className="flex items-center gap-2">
-          <Image src="/icon.svg" alt="Catalyst" width={28} height={28} />
-          Catalyst
+          <Image src="/icon.svg" alt="Humanize AI" width={28} height={28} />
+          Humanize AI
         </Link>
       </SidebarHeader>
       <SidebarContent />

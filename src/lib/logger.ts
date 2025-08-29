@@ -13,7 +13,7 @@ class CustomTransport extends Transport {
     });
 
     const body = {
-      name: "Catalyst",
+      name: "Humanize AI",
       level: info.level,
       context: {},
       message: info.message,

@@ -16,7 +16,7 @@ export default function OAuthButton({
       type="submit"
       className="relative flex gap-2 w-full bg-white text-black hover:bg-gray-100 border"
       onClick={() => {
-        localStorage.setItem("catalyst-auth-method", provider);
+        localStorage.setItem("humanizeai-auth-method", provider);
       }}
     >
       <Image

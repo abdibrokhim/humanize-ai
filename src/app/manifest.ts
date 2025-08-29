@@ -2,10 +2,10 @@ import { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Catalyst - Next.js Starter Kit",
-    short_name: "Catalyst",
+    name: "Humanize AI",
+    short_name: "Humanize AI",
     description:
-      "Catalyst is a Next.js starter kit that helps you build modern web applications faster and easier than ever before.",
+      "Humanize AI text with #1 AI humanizer, for free. Easily convert AI-generated text into human-like content.",
     start_url: "/",
     display: "standalone",
     icons: [

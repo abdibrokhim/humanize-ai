@@ -1,5 +1,4 @@
 import { auth } from "@/auth";
-import CatalystBadge from "@/components/footer/catalyst-badge";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import Link from "next/link";
@@ -19,8 +18,8 @@ export default async function Layout({
           href="/"
           className="flex gap-2 items-center mr-auto font-medium text-lg whitespace-pre"
         >
-          <Image src="/icon.svg" alt="Catalyst" width={30} height={30} />
-          Catalyst
+          <Image src="/icon.svg" alt="Humanize AI" width={30} height={30} />
+          Humanize AI
         </Link>
         {session ? (
           <Link href="/dashboard">
@@ -37,7 +36,6 @@ export default async function Layout({
       </header>
       {children}
       <footer className="flex w-full p-4 justify-start">
-        <CatalystBadge />
       </footer>
     </div>
   );

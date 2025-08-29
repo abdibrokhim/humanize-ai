@@ -1,8 +1,6 @@
-# <img src="src/app/icon.svg" alt="Catalyst Starter Kit" width="28" height="28" /> Catalyst Starter Kit
+# Humanize AI
 
-![GitHub Workflow Status](https://github.com/kovrichard/catalyst/actions/workflows/build.yml/badge.svg)
-
-This repository provides a powerful starter kit for building modern web applications using the following stack:
+Built using the following stack:
 
 - [Bun.js](https://bun.sh): A fast JavaScript runtime for modern web applications.
 - [Prisma](https://www.prisma.io): A next-generation ORM for TypeScript and JavaScript that simplifies database access.
@@ -22,10 +20,6 @@ This repository provides a powerful starter kit for building modern web applicat
 - [Google Tag Manager](https://tagmanager.google.com): For fine-grained tracking and analytics.
 - [Docker](https://www.docker.com): In case you need to containerize your application.
 - [GitHub Actions](https://github.com/features/actions): For continuous integration and deployment.
-
-It also contains an example [GitHub Actions workflow](/.github/workflows/build.yml) for continuous integration and deployment. The workflow installs the dependencies, lints the code, and builds the project.
-
-https://github.com/user-attachments/assets/b9d199c8-50ea-42f1-8d9f-d833b95aa91f
 
 ## Getting Started
 
@@ -69,7 +63,7 @@ This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-opti
 
 ## Database
 
-The Catalyst starter kit uses Prisma to interact with the database. By default, it uses PostgreSQL as the database engine.
+By default, it uses PostgreSQL as the database engine.
 
 To set up a local database for development, you can use Docker:
 
@@ -101,7 +95,7 @@ bun run migrate
 
 ## Authentication
 
-The Catalyst starter kit uses Auth.js for authentication. You can find the authentication logic in [`src/auth.ts`](src/auth.ts).
+You can find the authentication logic in [`src/auth.ts`](src/auth.ts).
 
 By default, a development secret is already set in the [`.env.sample`](.env.sample?plain=1#L26) file called `AUTH_SECRET`. Set this secret to a more secure random string at the hosting provider of your choice when deploying the application.
 
@@ -126,7 +120,7 @@ It also sets various SEO-related tags in the root [`layout.tsx`](src/app/layout.
 
 ## Payments
 
-The Catalyst starter kit uses Stripe for payment processing. The [`/api/stripe`](src/app/api/stripe/route.ts) endpoint is used to receive webhook events from Stripe. To enable this endpoint, set the `STRIPE_SECRET_KEY` and `STRIPE_WEBHOOK_SECRET` environment variables in the [`.env`](.env.sample?plain=1#L33) file.
+Humanize AI uses Stripe for payment processing. The [`/api/stripe`](src/app/api/stripe/route.ts) endpoint is used to receive webhook events from Stripe. To enable this endpoint, set the `STRIPE_SECRET_KEY` and `STRIPE_WEBHOOK_SECRET` environment variables in the [`.env`](.env.sample?plain=1#L33) file.
 
 In Stripe, set the webhook URL to `https://your-app-url/api/stripe`.
 
@@ -138,15 +132,15 @@ Configure the [endpoint](src/app/api/stripe/route.ts?plain=1#L26) to listen for 
 
 ### Billing Portal
 
-For ease of use, we suggest not to reinvent the wheel and use the [Stripe Billing Portal](https://docs.stripe.com/customer-management) to allow your users to manage their subscriptions. The Catalyst starter kit already has a helper function defined in [`src/lib/stripe.ts`](src/lib/stripe.ts?plain=1#L9) to create a session for the billing portal.
+For ease of use, we suggest not to reinvent the wheel and use the [Stripe Billing Portal](https://docs.stripe.com/customer-management) to allow your users to manage their subscriptions. Humanize AI already has a helper function defined in [`src/lib/stripe.ts`](src/lib/stripe.ts?plain=1#L9) to create a session for the billing portal.
 
 The helper function can only be used on the server side and ensures that the user is authenticated before creating the session. It has a single parameter: the Stripe `customerId` of the user.
 
-As the example dashboard of Catalyst can be found at `/dashboard`, the return URL of the billing portal is `http://localhost:3000/dashboard` by default. You can change this to any URL by setting the `STRIPE_PORTAL_RETURN_URL` environment variable in the [`.env`](.env.sample?plain=1#L35) file. 
+As the example dashboard of Humanize AI can be found at `/dashboard`, the return URL of the billing portal is `http://localhost:3000/dashboard` by default. You can change this to any URL by setting the `STRIPE_PORTAL_RETURN_URL` environment variable in the [`.env`](.env.sample?plain=1#L35) file. 
 
 ## Logging
 
-Catalyst uses Winston as the default logger and the default log level is `info`. You can change this by setting the `LOG_LEVEL` environment variable in the [`.env`](.env.sample?plain=1#L22) file.
+Humanize AI uses Winston as the default logger and the default log level is `info`. You can change this by setting the `LOG_LEVEL` environment variable in the [`.env`](.env.sample?plain=1#L22) file.
 
 If you want to configure a log drain, set the `LOG_DRAIN_URL` environment variable in the [`.env`](.env.sample?plain=1#L23) file. This will send the logs to the specified URL as well as to the console.
 
